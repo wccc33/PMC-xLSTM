@@ -1,0 +1,13 @@
+# PMC-xLSTM (tested with Python 3.8)
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+boruta
+xgboost
+shap
+gensim
+# PyTorch: install the build matching your CUDA version, e.g.
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+torch
